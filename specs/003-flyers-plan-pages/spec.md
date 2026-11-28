@@ -32,7 +32,8 @@ va con la identidad de Tari's y con afirmaciones que corresponden a su servicio 
 - Q: ¿La barra "Preguntas frecuentes"? → A: Va debajo del carrusel, con colores de la marca.
 - Q: ¿Qué servicios se listan? → A: Solo Firma Electrónica y Facturación Electrónica.
 - Q: ¿Accesos rápidos (estado de solicitud, recuperar clave…)? → A: Se omiten por ahora.
-- Q: ¿Entidad certificadora? → A: Uanataca.
+- Q: ¿Entidad certificadora? → A: Uanataca. *(Sustituida en la sesión 2026-11-28 por
+  "CORPNEWBEST CIA. LTDA.".)*
 - Q: ¿Flyers? → A: Se crea un flyer inicial con una recomendación sobre la firma electrónica, y se
   deja un espacio para que el responsable agregue sus propias imágenes y promociones.
 - Q: ¿Beneficios? → A: Los que proponga el equipo, más "asesoría postventa para firmar".
@@ -44,6 +45,11 @@ va con la identidad de Tari's y con afirmaciones que corresponden a su servicio 
   gestionada por su cuenta.
 - Q: ¿Dónde quedan los requisitos y las formas de pago? → A: En cada página de planes: requisitos
   de firma en la de firma, de facturación en la de facturación, y formas de pago en ambas.
+
+### Session 2026-11-28
+
+- Q: ¿Qué nombre de entidad certificadora debe mostrar el sitio? → A: "CORPNEWBEST CIA. LTDA.",
+  como quedó en el PR #4; reemplaza a "Uanataca".
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -311,8 +317,9 @@ planes.
   principal MUST seguir llevando a los planes correspondientes.
 - **FR-028**: Cada página nueva MUST tener su propio título, descripción, enlace canónico, icono y
   vista previa al compartir.
-- **FR-029**: La entidad certificadora MUST mostrarse como "Uanataca" donde hoy aparece el texto
-  alternativo "una entidad certificadora acreditada".
+- **FR-029**: La entidad certificadora MUST mostrarse como "CORPNEWBEST CIA. LTDA." donde el sitio
+  la nombra (antes, el texto genérico "una entidad certificadora acreditada"), tomada de la fuente
+  única de datos del negocio.
 
 **Generales**
 

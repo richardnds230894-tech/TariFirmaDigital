@@ -76,7 +76,7 @@ Banco Pichincha (`amarillo`) · BB Banco Bolivariano (`turquesa`) · PB Produban
 
 | Campo | Antes | Ahora |
 |-------|-------|-------|
-| `negocio.legal.entidadCertificadora` | `null` | `'Uanataca'` (FR-029) |
+| `negocio.legal.entidadCertificadora` | `null` | `'CORPNEWBEST CIA. LTDA.'` (FR-029) |
 
 ## Plan de Firma Electrónica (sin cambios de datos)
 
