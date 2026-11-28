@@ -78,7 +78,7 @@ Revierte el cambio al terminar.
    funciona y Preguntas. El enlace de la página actual se anuncia como página actual.
 2. Abre `index.html#firma-electronica`: termina en `firma.html#firma-electronica`. Lo mismo con
    `#facturacion` y `#requisitos` (FR-027).
-3. El hero dice "Emitida por Uanataca, entidad certificadora acreditada" (FR-029).
+3. El hero dice "Emitida por CORPNEWBEST CIA. LTDA., entidad certificadora acreditada" (FR-029).
 
 ## 7. Validación final
 

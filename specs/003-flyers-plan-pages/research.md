@@ -239,10 +239,11 @@ JavaScript.
 
 ## R12. Entidad certificadora (FR-029)
 
-**Decisión**: `siteData.negocio.legal.entidadCertificadora = 'Uanataca'`. Los ganchos
+**Decisión**: `siteData.negocio.legal.entidadCertificadora = 'CORPNEWBEST CIA. LTDA.'`. Los ganchos
 `data-legal` de la feature 002 ya la muestran en el hero, en el aviso de privacidad y en los
 términos, y el texto alternativo se oculta solo. Esto cierra uno de los cuatro pendientes de
-`tests/publicacion.test.js`.
+`tests/publicacion.test.js`. La decisión inicial fue "Uanataca"; el responsable la cambió por
+CORPNEWBEST CIA. LTDA. en el PR #4 (aclaración del 2026-11-28 en spec.md).
 
 ## R13. Medición de los flyers
 

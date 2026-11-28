@@ -62,7 +62,7 @@ certificadora. US3, US4, US5 y US6 dependen de esta fase.
   - `getCurrentNavPage` con `/`, `/index.html`, `/firma.html`, `/facturacion.html`, `/privacidad.html`, `/terminos.html` y una ruta desconocida (→ `index`), según data-model.md → Páginas;
   - `mapLegacyHash` con `#firma-electronica`, `#facturacion`, `#requisitos`, `#preguntas` (→ `null`) y `''` (→ `null`), según research R2;
   - invariante 14: en cada página, el menú de escritorio y el móvil enlazan a `index.html`, `firma.html`, `facturacion.html`, `index.html#como-funciona` e `index.html#preguntas`
-- [X] T005 [P] Ampliar `tests/data.test.js` con las reglas de `data-model.md → Banco.sigla`, `Banco.nombre` y `Banco.estilo`, con los cuatro valores actuales, y con `data-model.md → Datos del negocio.negocio.legal.entidadCertificadora` = `'Uanataca'`
+- [X] T005 [P] Ampliar `tests/data.test.js` con las reglas de `data-model.md → Banco.sigla`, `Banco.nombre` y `Banco.estilo`, con los cuatro valores actuales, y con `data-model.md → Datos del negocio.negocio.legal.entidadCertificadora` = `'CORPNEWBEST CIA. LTDA.'`
 
 ### Implementation
 
@@ -72,14 +72,14 @@ certificadora. US3, US4, US5 y US6 dependen de esta fase.
 
   Llamarlas en el arranque, antes de dibujar el resto
 - [X] T007 En `script.js`, agregar `siteData.bancos` con `data-model.md → Banco.sigla`, `Banco.nombre` y `Banco.estilo`; la traducción cerrada `estilo` → clases (research R7) y la función DOM `renderBanks()`, que dibuja cada `[data-bancos]` con el mismo diseño de tarjeta de banco actual. Llamarla en el arranque
-- [X] T008 En `script.js`, fijar `data-model.md → Datos del negocio.negocio.legal.entidadCertificadora` en `'Uanataca'` (FR-029, research R12)
+- [X] T008 En `script.js`, fijar `data-model.md → Datos del negocio.negocio.legal.entidadCertificadora` en `'CORPNEWBEST CIA. LTDA.'` (FR-029, research R12)
 - [X] T009 En la cabecera de `index.html`, reescribir el menú de escritorio y el móvil con enlaces a `index.html` (Inicio), `firma.html`, `facturacion.html`, `index.html#como-funciona` e `index.html#preguntas`, más el enlace "Promociones" a `index.html#promociones` (sigue con `data-promo-any`). Cada enlace de página lleva `data-nav="index|firma|facturacion"`. En los enlaces del logo y del footer, cambiar `href="#"` por `href="index.html"`
 - [X] T010 En `privacidad.html` y `terminos.html`, reemplazar la cabecera simplificada y el footer por el marcado compartido de `index.html` y agregar los botones flotantes y `#advisor-modal`, para que `script.js` funcione igual (FR-026)
 - [X] T011 Crear `firma.html` y `facturacion.html` como **esqueletos publicables**: el `<head>` y el marcado compartidos, y un `<main>` con el título ("Firma Electrónica" o "Facturación Electrónica"), el texto "Estamos preparando esta página. Mientras tanto, escríbenos por WhatsApp" y un botón `data-open-advisor="general"`. Así el menú (T009) y el destino del flyer inicial (T018) nunca dan 404, y `tests/layout.test.js` los incluye desde el principio (F1 del análisis)
 - [X] T012 Regenerar `tailwind.css` y ejecutar `node --test` sobre `tests/`: 0 fail. `tests/publicacion.test.js` muestra 3 pendientes (sale la entidad)
 - [X] T013 Verificar en Chrome por `file://` que el menú de `index.html`, `firma.html`, `facturacion.html`, `privacidad.html` y `terminos.html` lleva a sus destinos y que `aria-current` marca la página actual
 
-**Checkpoint**: plantilla compartida lista. El hero ya dice "Emitida por Uanataca, entidad
+**Checkpoint**: plantilla compartida lista. El hero ya dice "Emitida por CORPNEWBEST CIA. LTDA., entidad
 certificadora acreditada".
 
 ---
@@ -268,7 +268,7 @@ Natural y Representante Legal, y formas de pago.
 - [X] T042 [P] [US6] Ampliar `tests/metadata.test.js` para que recorra `firma.html` y `facturacion.html` según contracts/page-metadata.md: título, `description` de 150–160 caracteres, `og:*` y `canonical` con el dominio de `siteData.medicion.dominio`
 - [X] T043 [P] [US6] Ampliar `tests/html.test.js` con la invariante 18: ninguna página contiene "Security Data", "millones de firmas", "App móvil" ni "usuarios activos" (FR-031)
 - [X] T044 [US6] Completar el `<head>` de `firma.html` y de `facturacion.html` según contracts/page-metadata.md (FR-028)
-- [X] T045 [US6] Validar `quickstart.md` §6 por `file://` en Chrome: menú en las cinco páginas, `aria-current`, redirección de las anclas antiguas y "Emitida por Uanataca"
+- [X] T045 [US6] Validar `quickstart.md` §6 por `file://` en Chrome: menú en las cinco páginas, `aria-current`, redirección de las anclas antiguas y "Emitida por CORPNEWBEST CIA. LTDA."
 
 **Checkpoint**: todas las historias están completas.
 
@@ -342,7 +342,7 @@ Task: "Crear facturacion.html (US5)"
 ### MVP First (User Story 1)
 
 1. Setup + Foundational: menú nuevo en las cinco páginas, esqueleto de `firma.html` y
-   `facturacion.html` (T011) y Uanataca.
+   `facturacion.html` (T011) y CORPNEWBEST CIA. LTDA.
 2. US1: carrusel con la promoción y el flyer inicial, y la barra de preguntas.
 3. Validar con quickstart §2. Se puede publicar: los catálogos siguen en la principal hasta US3, y
    los enlaces nuevos llevan a páginas que ya existen.

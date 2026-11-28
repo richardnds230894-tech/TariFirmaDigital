@@ -28,7 +28,7 @@ marca y los textos de Tari's.
 **Navegación**: cabecera, footer y modal idénticos en las cinco páginas, vigilados por una
 prueba, y redirección de las anclas antiguas.
 
-**Datos**: la entidad certificadora queda como Uanataca.
+**Datos**: la entidad certificadora queda como CORPNEWBEST CIA. LTDA.
 
 ## Technical Context
 
@@ -140,7 +140,7 @@ facturacion.html    # NUEVO: banner de beneficios, #facturacion, #requisitos (2 
 privacidad.html     # MODIFICADO: cabecera, footer y modal compartidos (FR-026)
 terminos.html       # MODIFICADO: ídem
 script.js           # MODIFICADO
-                    #   1. DATOS: flyers, bancos, legal.entidadCertificadora = 'Uanataca'
+                    #   1. DATOS: flyers, bancos, legal.entidadCertificadora = 'CORPNEWBEST CIA. LTDA.'
                     #   2. PURAS: buildCarouselSlides, getActiveFlyers, isValidFlyerPage,
                     #      getNextIndex, formatSlideLabel, formatValidityLabel, mapLegacyHash,
                     #      getCurrentNavPage; buildProductDescription (flyer:, facturacion:)
